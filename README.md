@@ -85,6 +85,7 @@ The growth of AI and ML has enabled the processing of vast amounts of data and i
 
 - [Abi AI](https://abi.ai/) - Abi is an AI-powered health platform to assist you with medical questions. [FREE]
 - [Ada](https://ada.com/) - Ada is an AI-powered health platform that uses machine learning algorithms to provide personalized health assessments, symptom checking, and health information to individuals, empowering them to make informed decisions about their health. [FREE]
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open 15-language evidence-based health directory, 5 installable AI agent skills (`SKILL.md`), 16 free browser-private clinical calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c), and a zero-auth Remote MCP server (`https://healthvietnam.com/mcp`). [FREE/OPEN]
 
 ## Travel
 
