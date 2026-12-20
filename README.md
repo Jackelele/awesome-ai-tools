@@ -27,6 +27,8 @@ The growth of AI and ML has enabled the processing of vast amounts of data and i
 
 ## Coding
 
+- [SealedIn](https://sealedin.ai/) - Privacy-focused AI router with no registration, uncensored models and abliterated routes; prepaid inference and free MCP model, pricing and documentation discovery. [PAID; FREE MCP DISCOVERY]
+
 - [Chat Fuel](https://chatfuel.com/) - Chatfuel is a popular chatbot-building platform that enables businesses and individuals to create AI-powered chatbots for their websites, social media platforms, and messaging apps without any coding knowledge. [FREE/PAID]
 - [Leap AI](https://www.tryleap.ai/) - Drag and drop to build AI workflows without writing any code. Run your automations or integrate them to your apps via our API. [FREE/PAID]
 
