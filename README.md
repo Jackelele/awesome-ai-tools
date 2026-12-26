@@ -25,6 +25,8 @@ The growth of AI and ML has enabled the processing of vast amounts of data and i
 - [AskYourPDF](https://askyourpdf.com/) - AskYourPDF is an online tool that allows users to convert their PDF documents into interactive forms that can be filled out and signed electronically, making it easier for businesses to collect and manage data from clients and customers. [FREE]
 
 
+- [Seb AI](https://sebaioffical.lovable.app) - Free AI chat by Seb AI Inc with free S1 Mini/S1/S1 Pro/S2/Coder/S3 models, premium S4/S4.1, API available, tools and reasoning supported.
+
 ## Coding
 
 - [Chat Fuel](https://chatfuel.com/) - Chatfuel is a popular chatbot-building platform that enables businesses and individuals to create AI-powered chatbots for their websites, social media platforms, and messaging apps without any coding knowledge. [FREE/PAID]
