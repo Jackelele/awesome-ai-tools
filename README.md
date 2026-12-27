@@ -70,6 +70,7 @@ The growth of AI and ML has enabled the processing of vast amounts of data and i
 ## Social Media
 
 - [RePurpose](https://repurpose.io/) - Repurpose.io is a content distribution tool that allows you to automatically repurpose your live streams, podcasts, and videos into multiple pieces of content and share them across various social media platforms. [PAID]
+- [Sofia](https://www.sofia-post.com/en) - Creates social captions from photos and schedules posts after review in WhatsApp.
 - [VidIQ](https://vidiq.com/generate/) - AI Content Generator to accelerate your video creation process [FREE/PAID]
 - [WorldLift](https://wordlift.io/) - An AI-powered SEO tool that does the heavy lifting for you. [PAID]
 
